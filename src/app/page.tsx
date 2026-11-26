@@ -8,7 +8,7 @@ export default function Home() {
           あ
         </div>
         <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-[#ff5a67]">
-          Nihongo
+          Nihonggo Apps
         </p>
         <h1 className="text-4xl font-extrabold leading-tight sm:text-6xl">
           Belajar Jepang Jadi Lebih Seru

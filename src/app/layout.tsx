@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nihongo - Belajar Bahasa Jepang",
+  title: "Nihonggo Apps - Belajar Bahasa Jepang",
   description: "Platform pembelajaran bahasa Jepang yang interaktif.",
 };
 

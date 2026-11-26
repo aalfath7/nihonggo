@@ -5,7 +5,7 @@ export default function RegisterPage() {
   return (
     <div className="grid min-h-screen place-items-center px-5">
       <form className="w-full max-w-md rounded-3xl bg-white p-8 shadow-xl shadow-slate-200/50">
-        <Link href="/" className="text-xl font-extrabold">あ Nihongo</Link>
+        <Link href="/" className="text-xl font-extrabold">あ Nihonggo Apps</Link>
         <h1 className="mt-8 text-3xl font-extrabold">Buat Akun</h1>
         <p className="mt-2 text-sm text-slate-500">Mulai belajar bahasa Jepang hari ini.</p>
         <label className="mt-7 block text-sm font-bold" htmlFor="name">Nama</label>

@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nihonggo Apps
 
-## Getting Started
+Nihonggo Apps adalah platform pembelajaran bahasa Jepang interaktif yang mencakup materi Hiragana, Katakana, Kanji, kosakata, latihan, progres belajar, gamifikasi, dan administrasi konten.
 
-First, run the development server:
+## Teknologi
+
+- Next.js 16 App Router
+- React 19
+- TypeScript
+- Tailwind CSS
+- Drizzle ORM
+- Cloudflare D1
+- Cloudflare Wrangler
+
+## Struktur Utama
+
+```text
+src/
+├── app/          # Route dan halaman Next.js
+├── components/   # Komponen UI dan fitur antarmuka
+├── features/     # Modul fitur aplikasi
+├── lib/          # Database, autentikasi, dan utilitas
+└── types/        # Tipe data bersama
+
+drizzle/
+└── schema.ts     # Skema database D1
+```
+
+## Menjalankan Secara Lokal
+
+Install dependensi:
+
+```bash
+npm install
+```
+
+Jalankan server pengembangan:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Skrip
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev          # Menjalankan mode pengembangan
+npm run build        # Membuat build produksi
+npm run start        # Menjalankan build produksi
+npm run lint         # Menjalankan ESLint
+npm run db:generate  # Membuat migrasi Drizzle
+npm run db:migrate   # Menerapkan migrasi ke Cloudflare D1
+npm run db:studio    # Membuka Drizzle Studio
+```
 
-## Learn More
+## Konfigurasi Cloudflare D1
 
-To learn more about Next.js, take a look at the following resources:
+Salin `.env.example` menjadi `.env.local`, lalu isi kredensial Cloudflare:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+CLOUDFLARE_ACCOUNT_ID=
+CLOUDFLARE_DATABASE_ID=
+CLOUDFLARE_D1_TOKEN=
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Perbarui database ID pada `wrangler.jsonc` sebelum menerapkan aplikasi ke Cloudflare.

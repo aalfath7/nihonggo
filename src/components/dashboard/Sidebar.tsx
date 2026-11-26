@@ -12,7 +12,7 @@ export function Sidebar() {
     <aside className="flex min-h-screen w-[240px] flex-col border-r border-slate-100 bg-white px-5 py-6 max-lg:hidden">
       <Link href="/dashboard" className="flex items-center gap-3 px-2 text-xl font-extrabold">
         <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#ff5a67] text-lg text-white">あ</span>
-        Nihongo
+        Nihonggo Apps
       </Link>
       <nav className="mt-10 space-y-2">
         {links.map((link) => (
