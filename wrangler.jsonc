@@ -1,0 +1,12 @@
+{
+  "name": "nihongo",
+  "main": "src/app/api/health/route.ts",
+  "compatibility_date": "2026-11-26",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "japanapps-db",
+      "database_id": "replace-with-d1-database-id"
+    }
+  ]
+}
